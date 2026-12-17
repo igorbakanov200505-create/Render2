@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T00:30:11Z",
+  "checked_at": "2026-12-17T06:30:52Z",
   "status": "down",
   "http_status": 503,
-  "duration_ms": 226,
+  "duration_ms": 288,
   "error": "HTTP 503",
   "counts": {
-    "total": 110,
+    "total": 111,
     "success": 28,
-    "error": 82
+    "error": 83
   },
   "history": [
     {
@@ -779,6 +779,13 @@
       "status": "down",
       "http_status": 503,
       "duration_ms": 226,
+      "error": "HTTP 503"
+    },
+    {
+      "checked_at": "2026-12-17T06:30:52Z",
+      "status": "down",
+      "http_status": 503,
+      "duration_ms": 288,
       "error": "HTTP 503"
     }
   ]
